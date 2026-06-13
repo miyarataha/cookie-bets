@@ -54,29 +54,23 @@ alter table public.profiles enable row level security;
 alter table public.bets enable row level security;
 alter table public.transactions enable row level security;
 
+-- Read-only for clients: all writes (balance changes, bet/transaction
+-- creation) go through the security definer functions below, which
+-- bypass RLS. No insert/update/delete policies are granted to users —
+-- this prevents a client from e.g. setting their own balance or
+-- inserting a fake "won" bet directly via the REST API.
+
 create policy "Profiles are viewable by owner"
   on public.profiles for select
-  using (auth.uid() = id);
-
-create policy "Profiles are updatable by owner"
-  on public.profiles for update
   using (auth.uid() = id);
 
 create policy "Bets are viewable by owner"
   on public.bets for select
   using (auth.uid() = user_id);
 
-create policy "Bets are insertable by owner"
-  on public.bets for insert
-  with check (auth.uid() = user_id);
-
 create policy "Transactions are viewable by owner"
   on public.transactions for select
   using (auth.uid() = user_id);
-
-create policy "Transactions are insertable by owner"
-  on public.transactions for insert
-  with check (auth.uid() = user_id);
 
 -- ---------------------------------------------------------
 -- 5. New user provisioning trigger

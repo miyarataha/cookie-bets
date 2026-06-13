@@ -7,6 +7,7 @@ A French-first virtual sports-betting demo app (no real money — "cookies" are 
 1. Install dependencies: `npm install`
 2. Create a [Supabase](https://supabase.com) project (the free tier is enough)
 3. In the Supabase dashboard, open **SQL Editor → New query**, paste the contents of [`supabase/migration.sql`](supabase/migration.sql) and run it. This creates the `profiles`, `bets`, and `transactions` tables, sets up Row Level Security, and configures the new-user welcome bonus trigger and `place_bet` RPC function.
+   - If you ran an earlier version of `migration.sql` that included `update`/`insert` policies on these tables, also run [`supabase/migration_2_fix_rls.sql`](supabase/migration_2_fix_rls.sql) — it removes those overly-permissive policies (all writes go through `place_bet`/`handle_new_user`, which bypass RLS by design).
 4. In **Project Settings → API**, copy your Project URL and `anon`/`public` key.
 5. Copy `.env.example` to `.env.local` and fill in `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 6. (Recommended for this demo) In **Authentication → Providers → Email**, disable "Confirm email" so new accounts can log in immediately after registering.
