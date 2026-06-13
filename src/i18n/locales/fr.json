@@ -1,0 +1,101 @@
+{
+  "common": {
+    "appName": "Cookie Bets",
+    "tagline": "Misez vos cookies, pas votre argent",
+    "balance": "Solde",
+    "cookies": "cookies",
+    "nav": {
+      "home": "Accueil",
+      "profile": "Profil",
+      "login": "Connexion",
+      "register": "Inscription",
+      "logout": "Déconnexion",
+      "designSystem": "Design System"
+    },
+    "footer": {
+      "rights": "Tous droits réservés.",
+      "virtualNotice": "Cookie Bets utilise une monnaie virtuelle sans valeur réelle, à usage divertissement uniquement."
+    },
+    "language": "Langue"
+  },
+  "home": {
+    "heroTitle": "Misez vos cookies sur le sport",
+    "heroSubtitle": "Pariez sans risque avec notre monnaie virtuelle 100% gourmande.",
+    "sports": {
+      "all": "Tous",
+      "football": "Football",
+      "basketball": "Basketball",
+      "tennis": "Tennis",
+      "esport": "E-sport"
+    },
+    "upcoming": "Événements à venir",
+    "viewEvent": "Voir le match",
+    "loading": "Chargement des matchs...",
+    "liveError": "Impossible de charger les matchs en direct, affichage de matchs de démonstration."
+  },
+  "betting": {
+    "loading": "Chargement du match...",
+    "back": "Retour",
+    "markets": "Marchés",
+    "mainMarket": "Résultat du match",
+    "home": "1 (Domicile)",
+    "draw": "X (Match nul)",
+    "away": "2 (Extérieur)",
+    "betSlip": {
+      "title": "Mon ticket",
+      "empty": "Sélectionnez une cote pour commencer votre ticket.",
+      "stake": "Mise (cookies)",
+      "potentialWinnings": "Gain potentiel",
+      "placeBet": "Valider le pari",
+      "remove": "Retirer",
+      "betPlaced": "Pari enregistré !",
+      "loginRequired": "Connectez-vous pour valider votre pari.",
+      "insufficientBalance": "Solde de cookies insuffisant.",
+      "betError": "Impossible d'enregistrer le pari. Veuillez réessayer."
+    }
+  },
+  "profile": {
+    "title": "Mon profil",
+    "balance": "Solde de cookies",
+    "betHistory": "Historique des paris",
+    "transactionHistory": "Historique des transactions",
+    "status": {
+      "won": "Gagné",
+      "lost": "Perdu",
+      "pending": "En cours"
+    },
+    "stake": "Mise",
+    "odds": "Cote",
+    "potentialWin": "Gain potentiel",
+    "date": "Date"
+  },
+  "auth": {
+    "loginTitle": "Connexion",
+    "registerTitle": "Inscription",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "username": "Nom d'utilisateur",
+    "loginButton": "Se connecter",
+    "registerButton": "Créer mon compte",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "createAccount": "Créer un compte",
+    "signIn": "Se connecter",
+    "loading": "Chargement...",
+    "invalidCredentials": "E-mail ou mot de passe incorrect.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas.",
+    "registerError": "Impossible de créer le compte. Cette adresse e-mail est peut-être déjà utilisée.",
+    "confirmEmail": "Compte créé ! Vérifiez votre boîte mail pour confirmer votre adresse avant de vous connecter."
+  },
+  "designSystem": {
+    "title": "Design System",
+    "subtitle": "Composants, couleurs et typographie de Cookie Bets",
+    "colors": "Palette de couleurs",
+    "typography": "Typographie",
+    "buttons": "Boutons",
+    "badges": "Badges",
+    "cards": "Cartes",
+    "inputs": "Champs de formulaire"
+  }
+}

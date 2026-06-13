@@ -1,0 +1,101 @@
+{
+  "common": {
+    "appName": "Cookie Bets",
+    "tagline": "Bet your cookies, not your money",
+    "balance": "Balance",
+    "cookies": "cookies",
+    "nav": {
+      "home": "Home",
+      "profile": "Profile",
+      "login": "Log in",
+      "register": "Sign up",
+      "logout": "Log out",
+      "designSystem": "Design System"
+    },
+    "footer": {
+      "rights": "All rights reserved.",
+      "virtualNotice": "Cookie Bets uses a virtual currency with no real-world value, for entertainment purposes only."
+    },
+    "language": "Language"
+  },
+  "home": {
+    "heroTitle": "Bet your cookies on sports",
+    "heroSubtitle": "Bet risk-free with our 100% delicious virtual currency.",
+    "sports": {
+      "all": "All",
+      "football": "Football",
+      "basketball": "Basketball",
+      "tennis": "Tennis",
+      "esport": "Esports"
+    },
+    "upcoming": "Upcoming events",
+    "viewEvent": "View match",
+    "loading": "Loading matches...",
+    "liveError": "Couldn't load live matches, showing demo matches instead."
+  },
+  "betting": {
+    "loading": "Loading match...",
+    "back": "Back",
+    "markets": "Markets",
+    "mainMarket": "Match result",
+    "home": "1 (Home)",
+    "draw": "X (Draw)",
+    "away": "2 (Away)",
+    "betSlip": {
+      "title": "My slip",
+      "empty": "Select an odd to start your bet slip.",
+      "stake": "Stake (cookies)",
+      "potentialWinnings": "Potential winnings",
+      "placeBet": "Place bet",
+      "remove": "Remove",
+      "betPlaced": "Bet placed!",
+      "loginRequired": "Log in to place your bet.",
+      "insufficientBalance": "Not enough cookies in your balance.",
+      "betError": "Couldn't place your bet. Please try again."
+    }
+  },
+  "profile": {
+    "title": "My profile",
+    "balance": "Cookie balance",
+    "betHistory": "Bet history",
+    "transactionHistory": "Transaction history",
+    "status": {
+      "won": "Won",
+      "lost": "Lost",
+      "pending": "Pending"
+    },
+    "stake": "Stake",
+    "odds": "Odds",
+    "potentialWin": "Potential win",
+    "date": "Date"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "registerTitle": "Sign up",
+    "email": "Email address",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "username": "Username",
+    "loginButton": "Log in",
+    "registerButton": "Create my account",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "createAccount": "Create an account",
+    "signIn": "Sign in",
+    "loading": "Loading...",
+    "invalidCredentials": "Incorrect email or password.",
+    "passwordMismatch": "Passwords do not match.",
+    "registerError": "Couldn't create your account. This email may already be registered.",
+    "confirmEmail": "Account created! Check your inbox to confirm your email before logging in."
+  },
+  "designSystem": {
+    "title": "Design System",
+    "subtitle": "Components, colors and typography for Cookie Bets",
+    "colors": "Color palette",
+    "typography": "Typography",
+    "buttons": "Buttons",
+    "badges": "Badges",
+    "cards": "Cards",
+    "inputs": "Form inputs"
+  }
+}
